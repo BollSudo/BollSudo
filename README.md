@@ -132,18 +132,18 @@
 <!--START_SECTION:waka-->
 
 ```yaml
-From: 25 October 2025 - To: 25 October 2026
+From: 09 December 2025 - To: 09 December 2026
 
-Total Time: 169 hrs 20 mins
+Total Time: 194 hrs 7 mins
 
-JavaScript       67 hrs 5 mins         ▇▇▇▇▇▇▇▇▇▇▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   39.62 %
-PHP              25 hrs 25 mins        ▇▇▇▆▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   15.02 %
-Scala            19 hrs 6 mins         ▇▇▆▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   11.28 %
-Java             9 hrs 27 mins         ▇▅▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   05.59 %
-C#               7 hrs 36 mins         ▇▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   04.50 %
-Markdown         7 hrs 15 mins         ▇▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   04.28 %
-JSON             6 hrs 53 mins         ▇▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   04.07 %
-YAML             6 hrs 16 mins         ▇▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   03.71 %
+JavaScript       70 hrs 42 mins        ▇▇▇▇▇▇▇▇▇▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   36.43 %
+PHP              25 hrs 25 mins        ▇▇▇▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   13.10 %
+C                19 hrs 19 mins        ▇▇▅▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   09.96 %
+Scala            19 hrs 6 mins         ▇▇▅▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   09.84 %
+Markdown         11 hrs 45 mins        ▇▅▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   06.06 %
+Java             9 hrs 27 mins         ▇▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   04.87 %
+C#               7 hrs 36 mins         ▇▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   03.92 %
+JSON             7 hrs 2 mins          ▇▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂   03.62 %
 ```
 
 <!--END_SECTION:waka-->
